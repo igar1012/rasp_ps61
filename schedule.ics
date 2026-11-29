@@ -4,265 +4,11 @@ PRODID:-//AltSTU Schedule//RU
 X-WR-CALNAME:Расписание АлтГТУ (ПС-61)
 X-WR-TIMEZONE:Asia/Barnaul
 BEGIN:VEVENT
-SUMMARY:История России (пр.)
-DTSTART;TZID=Asia/Barnaul:20261123T095500
-DTEND;TZID=Asia/Barnaul:20261123T112500
-UID:20261123T0955_3861240442072481604@altstu
-DESCRIPTION:Преподаватель: Голуенко Т.А.доцен
- т\nАудитория: 407 В
-LOCATION:407 В
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Информатика (л.р.\, подгруппа А)
-DTSTART;TZID=Asia/Barnaul:20261123T113500
-DTEND;TZID=Asia/Barnaul:20261123T130500
-UID:20261123T1135_6188738316190232311@altstu
-DESCRIPTION:Преподаватель: Зрюмова А.Г.заведу
- ющий кафедрой\nАудитория: 264 ГК
-LOCATION:264 ГК
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Введение в компьютерное моделирова
- ние (л.р.\, подгруппа Б)
-DTSTART;TZID=Asia/Barnaul:20261123T113500
-DTEND;TZID=Asia/Barnaul:20261123T130500
-UID:20261123T1135_4470442930579910789@altstu
-DESCRIPTION:Преподаватель: Пронин С.П.професс
- ор\nАудитория: 426-а ГК
-LOCATION:426-а ГК
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Введение в компьютерное моделирова
- ние (л.р.\, подгруппа Б)
-DTSTART;TZID=Asia/Barnaul:20261123T113500
-DTEND;TZID=Asia/Barnaul:20261123T130500
-UID:20261123T1135_4470442930579910789@altstu
-DESCRIPTION:Преподаватель: Соловьев В.А.старш
- ий преподаватель\nАудитория: 426-а ГК
-LOCATION:426-а ГК
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Информатика (л.р.\, подгруппа А)
-DTSTART;TZID=Asia/Barnaul:20261123T133500
-DTEND;TZID=Asia/Barnaul:20261123T150500
-UID:20261123T1335_6188738316190232311@altstu
-DESCRIPTION:Преподаватель: Зрюмова А.Г.заведу
- ющий кафедрой\nАудитория: 264 ГК
-LOCATION:264 ГК
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Введение в компьютерное моделирова
- ние (л.р.\, подгруппа Б)
-DTSTART;TZID=Asia/Barnaul:20261123T133500
-DTEND;TZID=Asia/Barnaul:20261123T150500
-UID:20261123T1335_4470442930579910789@altstu
-DESCRIPTION:Преподаватель: Соловьев В.А.старш
- ий преподаватель\nАудитория: 426-а ГК
-LOCATION:426-а ГК
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Введение в компьютерное моделирова
- ние (л.р.\, подгруппа Б)
-DTSTART;TZID=Asia/Barnaul:20261123T133500
-DTEND;TZID=Asia/Barnaul:20261123T150500
-UID:20261123T1335_4470442930579910789@altstu
-DESCRIPTION:Преподаватель: Пронин С.П.професс
- ор\nАудитория: 426-а ГК
-LOCATION:426-а ГК
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Физическая культура и спорт (пр.)
-DTSTART;TZID=Asia/Barnaul:20261124T095500
-DTEND;TZID=Asia/Barnaul:20261124T112500
-UID:20261124T0955_7788049149344219608@altstu
-DESCRIPTION:Преподаватель: Мусатова Е.Г.старш
- ий преподаватель\nАудитория: кабинет Спо
- ртманеж
-LOCATION:кабинет Спортманеж
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Физическая культура и спорт (пр.)
-DTSTART;TZID=Asia/Barnaul:20261124T095500
-DTEND;TZID=Asia/Barnaul:20261124T112500
-UID:20261124T0955_7788049149344219608@altstu
-DESCRIPTION:Преподаватель: Бердышева Е.В.стар
- ший преподаватель\nАудитория: кабинет Сп
- ортманеж
-LOCATION:кабинет Спортманеж
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Химия (л.)
-DTSTART;TZID=Asia/Barnaul:20261124T113500
-DTEND;TZID=Asia/Barnaul:20261124T130500
-UID:20261124T1135_1090400979231431315@altstu
-DESCRIPTION:Преподаватель: Чернова Н.П.доцент
- \nАудитория: 516 ГК
-LOCATION:516 ГК
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Основы российской государственност
- и (пр.)
-DTSTART;TZID=Asia/Barnaul:20261124T133500
-DTEND;TZID=Asia/Barnaul:20261124T150500
-UID:20261124T1335_3419059011618785447@altstu
-DESCRIPTION:Преподаватель: Цыганенко Н.В.доце
- нт\nАудитория: 506 В
-LOCATION:506 В
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Высшая математика (л.)
-DTSTART;TZID=Asia/Barnaul:20261125T095500
-DTEND;TZID=Asia/Barnaul:20261125T112500
-UID:20261125T0955_1960520968112547836@altstu
-DESCRIPTION:Преподаватель: Гринева Т.В.доцент
- \nАудитория: 520 ГК
-LOCATION:520 ГК
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Химия (пр.)
-DTSTART;TZID=Asia/Barnaul:20261125T133500
-DTEND;TZID=Asia/Barnaul:20261125T150500
-UID:20261125T1335_6956855717845782748@altstu
-DESCRIPTION:Преподаватель: Вихарев А.А.доцент
- \nАудитория: 508 ГК
-LOCATION:508 ГК
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Иностранный язык (пр.\, подгруппа А)
-DTSTART;TZID=Asia/Barnaul:20261126T095500
-DTEND;TZID=Asia/Barnaul:20261126T112500
-UID:20261126T0955_2262997903900199830@altstu
-DESCRIPTION:Преподаватель: Беседина В.Г.завед
- ующий кафедрой\nАудитория: 537-5 ГК
-LOCATION:537-5 ГК
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Иностранный язык (пр.\, подгруппа Б)
-DTSTART;TZID=Asia/Barnaul:20261126T095500
-DTEND;TZID=Asia/Barnaul:20261126T112500
-UID:20261126T0955_7211572736282870429@altstu
-DESCRIPTION:Преподаватель: Манухина И.А.доцен
- т\nАудитория: 251 ГК
-LOCATION:251 ГК
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Иностранный язык (пр.\, подгруппа В)
-DTSTART;TZID=Asia/Barnaul:20261126T095500
-DTEND;TZID=Asia/Barnaul:20261126T112500
-UID:20261126T0955_6054144469837376014@altstu
-DESCRIPTION:Преподаватель: Исакова О.В.доцент
- \nАудитория: 537-4 ГК
-LOCATION:537-4 ГК
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Введение в компьютерное моделирова
- ние (л.)
-DTSTART;TZID=Asia/Barnaul:20261126T113500
-DTEND;TZID=Asia/Barnaul:20261126T130500
-UID:20261126T1135_819383720551223938@altstu
-DESCRIPTION:Преподаватель: Пронин С.П.професс
- ор\nАудитория: 519 ГК
-LOCATION:519 ГК
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Компьютерная графика (л.р.\, подгрупп
- а А)
-DTSTART;TZID=Asia/Barnaul:20261126T133500
-DTEND;TZID=Asia/Barnaul:20261126T150500
-UID:20261126T1335_7477446641428814397@altstu
-DESCRIPTION:Преподаватель: Чепуштанов А.А.доц
- ент\nАудитория: 426-а ГК
-LOCATION:426-а ГК
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Химия (л.р.\, подгруппа Б)
-DTSTART;TZID=Asia/Barnaul:20261126T133500
-DTEND;TZID=Asia/Barnaul:20261126T150500
-UID:20261126T1335_3576953729489482232@altstu
-DESCRIPTION:Преподаватель: Вихарев А.А.доцент
- \nАудитория: 506 ГК
-LOCATION:506 ГК
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Компьютерная графика (л.р.\, подгрупп
- а А)
-DTSTART;TZID=Asia/Barnaul:20261126T151500
-DTEND;TZID=Asia/Barnaul:20261126T164500
-UID:20261126T1515_7477446641428814397@altstu
-DESCRIPTION:Преподаватель: Чепуштанов А.А.доц
- ент\nАудитория: 426-а ГК
-LOCATION:426-а ГК
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Инженерная графика (пр.)
-DTSTART;TZID=Asia/Barnaul:20261127T081500
-DTEND;TZID=Asia/Barnaul:20261127T094500
-UID:20261127T0815_6283590272034828774@altstu
-DESCRIPTION:Преподаватель: Гурьев А.М.заведую
- щий кафедрой\nАудитория: 202 ГК
-LOCATION:202 ГК
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Инженерная графика (пр.)
-DTSTART;TZID=Asia/Barnaul:20261127T081500
-DTEND;TZID=Asia/Barnaul:20261127T094500
-UID:20261127T0815_6283590272034828774@altstu
-DESCRIPTION:Преподаватель: Малькова Н.Ю.старш
- ий преподаватель\nАудитория: 202 ГК
-LOCATION:202 ГК
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Высшая математика (пр.)
-DTSTART;TZID=Asia/Barnaul:20261127T095500
-DTEND;TZID=Asia/Barnaul:20261127T112500
-UID:20261127T0955_253328856465210911@altstu
-DESCRIPTION:Преподаватель: Гринева Т.В.доцент
- \nАудитория: 205 ПК
-LOCATION:205 ПК
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Компьютерная графика (л.р.\, подгрупп
- а Б)
-DTSTART;TZID=Asia/Barnaul:20261127T113500
-DTEND;TZID=Asia/Barnaul:20261127T130500
-UID:20261127T1135_3224073108841149276@altstu
-DESCRIPTION:Преподаватель: Чепуштанов А.А.доц
- ент\nАудитория: 426-а ГК
-LOCATION:426-а ГК
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Компьютерная графика (л.р.\, подгрупп
- а Б)
-DTSTART;TZID=Asia/Barnaul:20261127T133500
-DTEND;TZID=Asia/Barnaul:20261127T150500
-UID:20261127T1335_3224073108841149276@altstu
-DESCRIPTION:Преподаватель: Чепуштанов А.А.доц
- ент\nАудитория: 426-а ГК
-LOCATION:426-а ГК
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Основы российской государственност
- и (л.)
-DTSTART;TZID=Asia/Barnaul:20261128T113500
-DTEND;TZID=Asia/Barnaul:20261128T130500
-UID:20261128T1135_6141544241615330152@altstu
-DESCRIPTION:Преподаватель: Цыганенко Н.В.доце
- нт
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:История России (л.)
-DTSTART;TZID=Asia/Barnaul:20261128T133500
-DTEND;TZID=Asia/Barnaul:20261128T150500
-UID:20261128T1335_2058093314167043891@altstu
-DESCRIPTION:Преподаватель: Голуенко Т.А.доцен
- т
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Введение в компьютерное моделирова
  ние (л.р.\, подгруппа А)
 DTSTART;TZID=Asia/Barnaul:20261130T151500
 DTEND;TZID=Asia/Barnaul:20261130T164500
-UID:20261130T1515_7221570219095923367@altstu
+UID:20261130T1515_847832363109125202@altstu
 DESCRIPTION:Преподаватель: Соловьев В.А.старш
  ий преподаватель\nАудитория: 426-а ГК
 LOCATION:426-а ГК
@@ -271,7 +17,7 @@ BEGIN:VEVENT
 SUMMARY:Информатика (л.р.\, подгруппа Б)
 DTSTART;TZID=Asia/Barnaul:20261130T151500
 DTEND;TZID=Asia/Barnaul:20261130T164500
-UID:20261130T1515_2239331999895913065@altstu
+UID:20261130T1515_2922380736999696101@altstu
 DESCRIPTION:Преподаватель: Зрюмова А.Г.заведу
  ющий кафедрой\nАудитория: 264 ГК
 LOCATION:264 ГК
@@ -281,7 +27,7 @@ SUMMARY:Введение в компьютерное моделирова
  ние (л.р.\, подгруппа А)
 DTSTART;TZID=Asia/Barnaul:20261130T170500
 DTEND;TZID=Asia/Barnaul:20261130T183500
-UID:20261130T1705_7221570219095923367@altstu
+UID:20261130T1705_847832363109125202@altstu
 DESCRIPTION:Преподаватель: Соловьев В.А.старш
  ий преподаватель\nАудитория: 426-а ГК
 LOCATION:426-а ГК
@@ -290,7 +36,7 @@ BEGIN:VEVENT
 SUMMARY:Информатика (л.р.\, подгруппа Б)
 DTSTART;TZID=Asia/Barnaul:20261130T170500
 DTEND;TZID=Asia/Barnaul:20261130T183500
-UID:20261130T1705_2239331999895913065@altstu
+UID:20261130T1705_2922380736999696101@altstu
 DESCRIPTION:Преподаватель: Зрюмова А.Г.заведу
  ющий кафедрой\nАудитория: 264 ГК
 LOCATION:264 ГК
@@ -299,27 +45,27 @@ BEGIN:VEVENT
 SUMMARY:Физическая культура и спорт (пр.)
 DTSTART;TZID=Asia/Barnaul:20261201T095500
 DTEND;TZID=Asia/Barnaul:20261201T112500
-UID:20261201T0955_7788049149344219608@altstu
-DESCRIPTION:Преподаватель: Мусатова Е.Г.старш
- ий преподаватель\nАудитория: кабинет Спо
- ртманеж
+UID:20261201T0955_3099671746300227032@altstu
+DESCRIPTION:Преподаватель: Бердышева Е.В.стар
+ ший преподаватель\nАудитория: кабинет Сп
+ ортманеж
 LOCATION:кабинет Спортманеж
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Физическая культура и спорт (пр.)
 DTSTART;TZID=Asia/Barnaul:20261201T095500
 DTEND;TZID=Asia/Barnaul:20261201T112500
-UID:20261201T0955_7788049149344219608@altstu
-DESCRIPTION:Преподаватель: Бердышева Е.В.стар
- ший преподаватель\nАудитория: кабинет Сп
- ортманеж
+UID:20261201T0955_3099671746300227032@altstu
+DESCRIPTION:Преподаватель: Мусатова Е.Г.старш
+ ий преподаватель\nАудитория: кабинет Спо
+ ртманеж
 LOCATION:кабинет Спортманеж
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Информатика (л.)
 DTSTART;TZID=Asia/Barnaul:20261201T113500
 DTEND;TZID=Asia/Barnaul:20261201T130500
-UID:20261201T1135_6816068888612003636@altstu
+UID:20261201T1135_7292147698290555073@altstu
 DESCRIPTION:Преподаватель: Зрюмова А.Г.заведу
  ющий кафедрой\nАудитория: 517 ГК
 LOCATION:517 ГК
@@ -329,7 +75,7 @@ SUMMARY:Основы российской государственност
  и (пр.)
 DTSTART;TZID=Asia/Barnaul:20261201T133500
 DTEND;TZID=Asia/Barnaul:20261201T150500
-UID:20261201T1335_7933355028590460443@altstu
+UID:20261201T1335_2220083445616049503@altstu
 DESCRIPTION:Преподаватель: Цыганенко Н.В.доце
  нт\nАудитория: 205 ПК
 LOCATION:205 ПК
@@ -338,7 +84,7 @@ BEGIN:VEVENT
 SUMMARY:История России (пр.)
 DTSTART;TZID=Asia/Barnaul:20261201T151500
 DTEND;TZID=Asia/Barnaul:20261201T164500
-UID:20261201T1515_3861240442072481604@altstu
+UID:20261201T1515_1764944714017204002@altstu
 DESCRIPTION:Преподаватель: Голуенко Т.А.доцен
  т\nАудитория: 407 В
 LOCATION:407 В
@@ -347,7 +93,7 @@ BEGIN:VEVENT
 SUMMARY:Химия (л.р.\, подгруппа А)
 DTSTART;TZID=Asia/Barnaul:20261202T095500
 DTEND;TZID=Asia/Barnaul:20261202T112500
-UID:20261202T0955_5265406650443914831@altstu
+UID:20261202T0955_3389681439361326991@altstu
 DESCRIPTION:Преподаватель: Чернова Н.П.доцент
  \nАудитория: 506 ГК
 LOCATION:506 ГК
@@ -356,7 +102,7 @@ BEGIN:VEVENT
 SUMMARY:Компьютерная графика (л.)
 DTSTART;TZID=Asia/Barnaul:20261202T113500
 DTEND;TZID=Asia/Barnaul:20261202T130500
-UID:20261202T1135_3772440686836144002@altstu
+UID:20261202T1135_6370981962040986339@altstu
 DESCRIPTION:Преподаватель: Чепуштанов А.А.доц
  ент\nАудитория: 518 ГК
 LOCATION:518 ГК
@@ -365,7 +111,7 @@ BEGIN:VEVENT
 SUMMARY:Иностранный язык (пр.\, подгруппа А)
 DTSTART;TZID=Asia/Barnaul:20261203T095500
 DTEND;TZID=Asia/Barnaul:20261203T112500
-UID:20261203T0955_2262997903900199830@altstu
+UID:20261203T0955_4931954779790962878@altstu
 DESCRIPTION:Преподаватель: Беседина В.Г.завед
  ующий кафедрой\nАудитория: 537-5 ГК
 LOCATION:537-5 ГК
@@ -374,7 +120,7 @@ BEGIN:VEVENT
 SUMMARY:Иностранный язык (пр.\, подгруппа Б)
 DTSTART;TZID=Asia/Barnaul:20261203T095500
 DTEND;TZID=Asia/Barnaul:20261203T112500
-UID:20261203T0955_7211572736282870429@altstu
+UID:20261203T0955_1153765820433084958@altstu
 DESCRIPTION:Преподаватель: Манухина И.А.доцен
  т\nАудитория: 251 ГК
 LOCATION:251 ГК
@@ -383,7 +129,7 @@ BEGIN:VEVENT
 SUMMARY:Иностранный язык (пр.\, подгруппа В)
 DTSTART;TZID=Asia/Barnaul:20261203T095500
 DTEND;TZID=Asia/Barnaul:20261203T112500
-UID:20261203T0955_6054144469837376014@altstu
+UID:20261203T0955_988376430137840804@altstu
 DESCRIPTION:Преподаватель: Исакова О.В.доцент
  \nАудитория: 537-4 ГК
 LOCATION:537-4 ГК
@@ -392,7 +138,7 @@ BEGIN:VEVENT
 SUMMARY:Инженерная графика (л.)
 DTSTART;TZID=Asia/Barnaul:20261203T113500
 DTEND;TZID=Asia/Barnaul:20261203T130500
-UID:20261203T1135_4624051550593668877@altstu
+UID:20261203T1135_4901635254640545825@altstu
 DESCRIPTION:Преподаватель: Шишковская И.Л.доц
  ент\nАудитория: 205 Г
 LOCATION:205 Г
@@ -401,7 +147,7 @@ BEGIN:VEVENT
 SUMMARY:История России (л.)
 DTSTART;TZID=Asia/Barnaul:20261203T133500
 DTEND;TZID=Asia/Barnaul:20261203T150500
-UID:20261203T1335_7000497890870183206@altstu
+UID:20261203T1335_4628051444488508343@altstu
 DESCRIPTION:Преподаватель: Голуенко Т.А.доцен
  т\nАудитория: 205 Г
 LOCATION:205 Г
@@ -410,25 +156,25 @@ BEGIN:VEVENT
 SUMMARY:Инженерная графика (л.р.)
 DTSTART;TZID=Asia/Barnaul:20261204T081500
 DTEND;TZID=Asia/Barnaul:20261204T094500
-UID:20261204T0815_6367554614317786003@altstu
-DESCRIPTION:Преподаватель: Малькова Н.Ю.старш
- ий преподаватель\nАудитория: 202 ГК
+UID:20261204T0815_1489682907543618761@altstu
+DESCRIPTION:Преподаватель: Гурьев А.М.заведую
+ щий кафедрой\nАудитория: 202 ГК
 LOCATION:202 ГК
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Инженерная графика (л.р.)
 DTSTART;TZID=Asia/Barnaul:20261204T081500
 DTEND;TZID=Asia/Barnaul:20261204T094500
-UID:20261204T0815_6367554614317786003@altstu
-DESCRIPTION:Преподаватель: Гурьев А.М.заведую
- щий кафедрой\nАудитория: 202 ГК
+UID:20261204T0815_1489682907543618761@altstu
+DESCRIPTION:Преподаватель: Малькова Н.Ю.старш
+ ий преподаватель\nАудитория: 202 ГК
 LOCATION:202 ГК
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Высшая математика (пр.)
 DTSTART;TZID=Asia/Barnaul:20261204T095500
 DTEND;TZID=Asia/Barnaul:20261204T112500
-UID:20261204T0955_5268300280818769481@altstu
+UID:20261204T0955_7319812505884287137@altstu
 DESCRIPTION:Преподаватель: Гринева Т.В.доцент
  \nАудитория: 506 В
 LOCATION:506 В
@@ -437,7 +183,7 @@ BEGIN:VEVENT
 SUMMARY:Высшая математика (л.)
 DTSTART;TZID=Asia/Barnaul:20261204T113500
 DTEND;TZID=Asia/Barnaul:20261204T130500
-UID:20261204T1135_332681585102694627@altstu
+UID:20261204T1135_3447130887912531081@altstu
 DESCRIPTION:Преподаватель: Гринева Т.В.доцент
  \nАудитория: 506 В
 LOCATION:506 В
@@ -446,7 +192,7 @@ BEGIN:VEVENT
 SUMMARY:Информатика (л.р.\, подгруппа А)
 DTSTART;TZID=Asia/Barnaul:20261207T113500
 DTEND;TZID=Asia/Barnaul:20261207T130500
-UID:20261207T1135_6188738316190232311@altstu
+UID:20261207T1135_3668248590286406340@altstu
 DESCRIPTION:Преподаватель: Зрюмова А.Г.заведу
  ющий кафедрой\nАудитория: 264 ГК
 LOCATION:264 ГК
@@ -456,7 +202,7 @@ SUMMARY:Введение в компьютерное моделирова
  ние (л.р.\, подгруппа Б)
 DTSTART;TZID=Asia/Barnaul:20261207T113500
 DTEND;TZID=Asia/Barnaul:20261207T130500
-UID:20261207T1135_4470442930579910789@altstu
+UID:20261207T1135_5839570949404027552@altstu
 DESCRIPTION:Преподаватель: Соловьев В.А.старш
  ий преподаватель\nАудитория: 426-а ГК
 LOCATION:426-а ГК
@@ -465,7 +211,7 @@ BEGIN:VEVENT
 SUMMARY:Информатика (л.р.\, подгруппа А)
 DTSTART;TZID=Asia/Barnaul:20261207T133500
 DTEND;TZID=Asia/Barnaul:20261207T150500
-UID:20261207T1335_6188738316190232311@altstu
+UID:20261207T1335_3668248590286406340@altstu
 DESCRIPTION:Преподаватель: Зрюмова А.Г.заведу
  ющий кафедрой\nАудитория: 264 ГК
 LOCATION:264 ГК
@@ -475,7 +221,7 @@ SUMMARY:Введение в компьютерное моделирова
  ние (л.р.\, подгруппа Б)
 DTSTART;TZID=Asia/Barnaul:20261207T133500
 DTEND;TZID=Asia/Barnaul:20261207T150500
-UID:20261207T1335_4470442930579910789@altstu
+UID:20261207T1335_5839570949404027552@altstu
 DESCRIPTION:Преподаватель: Соловьев В.А.старш
  ий преподаватель\nАудитория: 426-а ГК
 LOCATION:426-а ГК
@@ -484,27 +230,27 @@ BEGIN:VEVENT
 SUMMARY:Физическая культура и спорт (пр.)
 DTSTART;TZID=Asia/Barnaul:20261208T095500
 DTEND;TZID=Asia/Barnaul:20261208T112500
-UID:20261208T0955_7788049149344219608@altstu
-DESCRIPTION:Преподаватель: Бердышева Е.В.стар
- ший преподаватель\nАудитория: кабинет Сп
- ортманеж
-LOCATION:кабинет Спортманеж
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Физическая культура и спорт (пр.)
-DTSTART;TZID=Asia/Barnaul:20261208T095500
-DTEND;TZID=Asia/Barnaul:20261208T112500
-UID:20261208T0955_7788049149344219608@altstu
+UID:20261208T0955_3099671746300227032@altstu
 DESCRIPTION:Преподаватель: Мусатова Е.Г.старш
  ий преподаватель\nАудитория: кабинет Спо
  ртманеж
 LOCATION:кабинет Спортманеж
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Физическая культура и спорт (пр.)
+DTSTART;TZID=Asia/Barnaul:20261208T095500
+DTEND;TZID=Asia/Barnaul:20261208T112500
+UID:20261208T0955_3099671746300227032@altstu
+DESCRIPTION:Преподаватель: Бердышева Е.В.стар
+ ший преподаватель\nАудитория: кабинет Сп
+ ортманеж
+LOCATION:кабинет Спортманеж
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Химия (л.)
 DTSTART;TZID=Asia/Barnaul:20261208T113500
 DTEND;TZID=Asia/Barnaul:20261208T130500
-UID:20261208T1135_1090400979231431315@altstu
+UID:20261208T1135_7109838754877449959@altstu
 DESCRIPTION:Преподаватель: Чернова Н.П.доцент
  \nАудитория: 516 ГК
 LOCATION:516 ГК
@@ -514,7 +260,7 @@ SUMMARY:Основы российской государственност
  и (пр.)
 DTSTART;TZID=Asia/Barnaul:20261208T133500
 DTEND;TZID=Asia/Barnaul:20261208T150500
-UID:20261208T1335_3419059011618785447@altstu
+UID:20261208T1335_8841350890848047915@altstu
 DESCRIPTION:Преподаватель: Цыганенко Н.В.доце
  нт\nАудитория: 506 В
 LOCATION:506 В
@@ -523,7 +269,7 @@ BEGIN:VEVENT
 SUMMARY:Высшая математика (л.)
 DTSTART;TZID=Asia/Barnaul:20261209T095500
 DTEND;TZID=Asia/Barnaul:20261209T112500
-UID:20261209T0955_1960520968112547836@altstu
+UID:20261209T0955_5559858511130541740@altstu
 DESCRIPTION:Преподаватель: Гринева Т.В.доцент
  \nАудитория: 520 ГК
 LOCATION:520 ГК
@@ -532,7 +278,7 @@ BEGIN:VEVENT
 SUMMARY:История России (пр.)
 DTSTART;TZID=Asia/Barnaul:20261209T113500
 DTEND;TZID=Asia/Barnaul:20261209T130500
-UID:20261209T1135_3861240442072481604@altstu
+UID:20261209T1135_1764944714017204002@altstu
 DESCRIPTION:Преподаватель: Голуенко Т.А.доцен
  т\nАудитория: 407 В
 LOCATION:407 В
@@ -541,7 +287,7 @@ BEGIN:VEVENT
 SUMMARY:Химия (пр.)
 DTSTART;TZID=Asia/Barnaul:20261209T133500
 DTEND;TZID=Asia/Barnaul:20261209T150500
-UID:20261209T1335_6956855717845782748@altstu
+UID:20261209T1335_5135258274192536083@altstu
 DESCRIPTION:Преподаватель: Вихарев А.А.доцент
  \nАудитория: 508 ГК
 LOCATION:508 ГК
@@ -550,7 +296,7 @@ BEGIN:VEVENT
 SUMMARY:Иностранный язык (пр.\, подгруппа А)
 DTSTART;TZID=Asia/Barnaul:20261210T095500
 DTEND;TZID=Asia/Barnaul:20261210T112500
-UID:20261210T0955_2262997903900199830@altstu
+UID:20261210T0955_4931954779790962878@altstu
 DESCRIPTION:Преподаватель: Беседина В.Г.завед
  ующий кафедрой\nАудитория: 537-5 ГК
 LOCATION:537-5 ГК
@@ -559,7 +305,7 @@ BEGIN:VEVENT
 SUMMARY:Иностранный язык (пр.\, подгруппа Б)
 DTSTART;TZID=Asia/Barnaul:20261210T095500
 DTEND;TZID=Asia/Barnaul:20261210T112500
-UID:20261210T0955_7211572736282870429@altstu
+UID:20261210T0955_1153765820433084958@altstu
 DESCRIPTION:Преподаватель: Манухина И.А.доцен
  т\nАудитория: 251 ГК
 LOCATION:251 ГК
@@ -568,7 +314,7 @@ BEGIN:VEVENT
 SUMMARY:Иностранный язык (пр.\, подгруппа В)
 DTSTART;TZID=Asia/Barnaul:20261210T095500
 DTEND;TZID=Asia/Barnaul:20261210T112500
-UID:20261210T0955_6054144469837376014@altstu
+UID:20261210T0955_988376430137840804@altstu
 DESCRIPTION:Преподаватель: Исакова О.В.доцент
  \nАудитория: 537-4 ГК
 LOCATION:537-4 ГК
@@ -578,7 +324,7 @@ SUMMARY:Введение в компьютерное моделирова
  ние (л.)
 DTSTART;TZID=Asia/Barnaul:20261210T113500
 DTEND;TZID=Asia/Barnaul:20261210T130500
-UID:20261210T1135_819383720551223938@altstu
+UID:20261210T1135_5035973994542625120@altstu
 DESCRIPTION:Преподаватель: Пронин С.П.професс
  ор\nАудитория: 519 ГК
 LOCATION:519 ГК
@@ -588,7 +334,7 @@ SUMMARY:Компьютерная графика (л.р.\, подгрупп
  а А)
 DTSTART;TZID=Asia/Barnaul:20261210T133500
 DTEND;TZID=Asia/Barnaul:20261210T150500
-UID:20261210T1335_7477446641428814397@altstu
+UID:20261210T1335_4895967407432674025@altstu
 DESCRIPTION:Преподаватель: Чепуштанов А.А.доц
  ент\nАудитория: 426-а ГК
 LOCATION:426-а ГК
@@ -597,7 +343,7 @@ BEGIN:VEVENT
 SUMMARY:Химия (л.р.\, подгруппа Б)
 DTSTART;TZID=Asia/Barnaul:20261210T133500
 DTEND;TZID=Asia/Barnaul:20261210T150500
-UID:20261210T1335_3576953729489482232@altstu
+UID:20261210T1335_3336551261121142033@altstu
 DESCRIPTION:Преподаватель: Вихарев А.А.доцент
  \nАудитория: 506 ГК
 LOCATION:506 ГК
@@ -607,7 +353,7 @@ SUMMARY:Компьютерная графика (л.р.\, подгрупп
  а А)
 DTSTART;TZID=Asia/Barnaul:20261210T151500
 DTEND;TZID=Asia/Barnaul:20261210T164500
-UID:20261210T1515_7477446641428814397@altstu
+UID:20261210T1515_4895967407432674025@altstu
 DESCRIPTION:Преподаватель: Чепуштанов А.А.доц
  ент\nАудитория: 426-а ГК
 LOCATION:426-а ГК
@@ -616,7 +362,7 @@ BEGIN:VEVENT
 SUMMARY:Инженерная графика (пр.)
 DTSTART;TZID=Asia/Barnaul:20261211T081500
 DTEND;TZID=Asia/Barnaul:20261211T094500
-UID:20261211T0815_6283590272034828774@altstu
+UID:20261211T0815_991788063361557139@altstu
 DESCRIPTION:Преподаватель: Гурьев А.М.заведую
  щий кафедрой\nАудитория: 202 ГК
 LOCATION:202 ГК
@@ -625,7 +371,7 @@ BEGIN:VEVENT
 SUMMARY:Инженерная графика (пр.)
 DTSTART;TZID=Asia/Barnaul:20261211T081500
 DTEND;TZID=Asia/Barnaul:20261211T094500
-UID:20261211T0815_6283590272034828774@altstu
+UID:20261211T0815_991788063361557139@altstu
 DESCRIPTION:Преподаватель: Малькова Н.Ю.старш
  ий преподаватель\nАудитория: 202 ГК
 LOCATION:202 ГК
@@ -634,7 +380,7 @@ BEGIN:VEVENT
 SUMMARY:Высшая математика (пр.)
 DTSTART;TZID=Asia/Barnaul:20261211T095500
 DTEND;TZID=Asia/Barnaul:20261211T112500
-UID:20261211T0955_253328856465210911@altstu
+UID:20261211T0955_8138305835589033417@altstu
 DESCRIPTION:Преподаватель: Гринева Т.В.доцент
  \nАудитория: 205 ПК
 LOCATION:205 ПК
@@ -644,7 +390,7 @@ SUMMARY:Компьютерная графика (л.р.\, подгрупп
  а Б)
 DTSTART;TZID=Asia/Barnaul:20261211T113500
 DTEND;TZID=Asia/Barnaul:20261211T130500
-UID:20261211T1135_3224073108841149276@altstu
+UID:20261211T1135_6773932651396047796@altstu
 DESCRIPTION:Преподаватель: Чепуштанов А.А.доц
  ент\nАудитория: 426-а ГК
 LOCATION:426-а ГК
@@ -654,7 +400,7 @@ SUMMARY:Компьютерная графика (л.р.\, подгрупп
  а Б)
 DTSTART;TZID=Asia/Barnaul:20261211T133500
 DTEND;TZID=Asia/Barnaul:20261211T150500
-UID:20261211T1335_3224073108841149276@altstu
+UID:20261211T1335_6773932651396047796@altstu
 DESCRIPTION:Преподаватель: Чепуштанов А.А.доц
  ент\nАудитория: 426-а ГК
 LOCATION:426-а ГК
@@ -663,7 +409,7 @@ BEGIN:VEVENT
 SUMMARY:История России (л.)
 DTSTART;TZID=Asia/Barnaul:20261212T081500
 DTEND;TZID=Asia/Barnaul:20261212T094500
-UID:20261212T0815_2058093314167043891@altstu
+UID:20261212T0815_1272113104079879276@altstu
 DESCRIPTION:Преподаватель: Голуенко Т.А.доцен
  т
 END:VEVENT
@@ -672,7 +418,7 @@ SUMMARY:Основы российской государственност
  и (л.)
 DTSTART;TZID=Asia/Barnaul:20261212T095500
 DTEND;TZID=Asia/Barnaul:20261212T112500
-UID:20261212T0955_6141544241615330152@altstu
+UID:20261212T0955_1273232706167529203@altstu
 DESCRIPTION:Преподаватель: Цыганенко Н.В.доце
  нт
 END:VEVENT
@@ -681,7 +427,7 @@ SUMMARY:Введение в компьютерное моделирова
  ние (л.р.\, подгруппа А)
 DTSTART;TZID=Asia/Barnaul:20261214T151500
 DTEND;TZID=Asia/Barnaul:20261214T164500
-UID:20261214T1515_7221570219095923367@altstu
+UID:20261214T1515_847832363109125202@altstu
 DESCRIPTION:Преподаватель: Соловьев В.А.старш
  ий преподаватель\nАудитория: 426-а ГК
 LOCATION:426-а ГК
@@ -690,7 +436,7 @@ BEGIN:VEVENT
 SUMMARY:Информатика (л.р.\, подгруппа Б)
 DTSTART;TZID=Asia/Barnaul:20261214T151500
 DTEND;TZID=Asia/Barnaul:20261214T164500
-UID:20261214T1515_2239331999895913065@altstu
+UID:20261214T1515_2922380736999696101@altstu
 DESCRIPTION:Преподаватель: Зрюмова А.Г.заведу
  ющий кафедрой\nАудитория: 264 ГК
 LOCATION:264 ГК
@@ -700,7 +446,7 @@ SUMMARY:Введение в компьютерное моделирова
  ние (л.р.\, подгруппа А)
 DTSTART;TZID=Asia/Barnaul:20261214T170500
 DTEND;TZID=Asia/Barnaul:20261214T183500
-UID:20261214T1705_7221570219095923367@altstu
+UID:20261214T1705_847832363109125202@altstu
 DESCRIPTION:Преподаватель: Соловьев В.А.старш
  ий преподаватель\nАудитория: 426-а ГК
 LOCATION:426-а ГК
@@ -709,7 +455,7 @@ BEGIN:VEVENT
 SUMMARY:Информатика (л.р.\, подгруппа Б)
 DTSTART;TZID=Asia/Barnaul:20261214T170500
 DTEND;TZID=Asia/Barnaul:20261214T183500
-UID:20261214T1705_2239331999895913065@altstu
+UID:20261214T1705_2922380736999696101@altstu
 DESCRIPTION:Преподаватель: Зрюмова А.Г.заведу
  ющий кафедрой\nАудитория: 264 ГК
 LOCATION:264 ГК
@@ -718,7 +464,7 @@ BEGIN:VEVENT
 SUMMARY:Физическая культура и спорт (пр.)
 DTSTART;TZID=Asia/Barnaul:20261215T095500
 DTEND;TZID=Asia/Barnaul:20261215T112500
-UID:20261215T0955_7788049149344219608@altstu
+UID:20261215T0955_3099671746300227032@altstu
 DESCRIPTION:Преподаватель: Бердышева Е.В.стар
  ший преподаватель\nАудитория: кабинет Сп
  ортманеж
@@ -728,7 +474,7 @@ BEGIN:VEVENT
 SUMMARY:Физическая культура и спорт (пр.)
 DTSTART;TZID=Asia/Barnaul:20261215T095500
 DTEND;TZID=Asia/Barnaul:20261215T112500
-UID:20261215T0955_7788049149344219608@altstu
+UID:20261215T0955_3099671746300227032@altstu
 DESCRIPTION:Преподаватель: Мусатова Е.Г.старш
  ий преподаватель\nАудитория: кабинет Спо
  ртманеж
@@ -738,7 +484,7 @@ BEGIN:VEVENT
 SUMMARY:Информатика (л.)
 DTSTART;TZID=Asia/Barnaul:20261215T113500
 DTEND;TZID=Asia/Barnaul:20261215T130500
-UID:20261215T1135_6816068888612003636@altstu
+UID:20261215T1135_7292147698290555073@altstu
 DESCRIPTION:Преподаватель: Зрюмова А.Г.заведу
  ющий кафедрой\nАудитория: 517 ГК
 LOCATION:517 ГК
@@ -748,7 +494,7 @@ SUMMARY:Основы российской государственност
  и (пр.)
 DTSTART;TZID=Asia/Barnaul:20261215T133500
 DTEND;TZID=Asia/Barnaul:20261215T150500
-UID:20261215T1335_7933355028590460443@altstu
+UID:20261215T1335_2220083445616049503@altstu
 DESCRIPTION:Преподаватель: Цыганенко Н.В.доце
  нт\nАудитория: 205 ПК
 LOCATION:205 ПК
@@ -757,7 +503,7 @@ BEGIN:VEVENT
 SUMMARY:История России (пр.)
 DTSTART;TZID=Asia/Barnaul:20261215T151500
 DTEND;TZID=Asia/Barnaul:20261215T164500
-UID:20261215T1515_3861240442072481604@altstu
+UID:20261215T1515_1764944714017204002@altstu
 DESCRIPTION:Преподаватель: Голуенко Т.А.доцен
  т\nАудитория: 407 В
 LOCATION:407 В
@@ -766,7 +512,7 @@ BEGIN:VEVENT
 SUMMARY:Химия (л.р.\, подгруппа А)
 DTSTART;TZID=Asia/Barnaul:20261216T095500
 DTEND;TZID=Asia/Barnaul:20261216T112500
-UID:20261216T0955_5265406650443914831@altstu
+UID:20261216T0955_3389681439361326991@altstu
 DESCRIPTION:Преподаватель: Чернова Н.П.доцент
  \nАудитория: 506 ГК
 LOCATION:506 ГК
@@ -775,7 +521,7 @@ BEGIN:VEVENT
 SUMMARY:Компьютерная графика (л.)
 DTSTART;TZID=Asia/Barnaul:20261216T113500
 DTEND;TZID=Asia/Barnaul:20261216T130500
-UID:20261216T1135_3772440686836144002@altstu
+UID:20261216T1135_6370981962040986339@altstu
 DESCRIPTION:Преподаватель: Чепуштанов А.А.доц
  ент\nАудитория: 518 ГК
 LOCATION:518 ГК
@@ -784,7 +530,7 @@ BEGIN:VEVENT
 SUMMARY:Иностранный язык (пр.\, подгруппа А)
 DTSTART;TZID=Asia/Barnaul:20261217T095500
 DTEND;TZID=Asia/Barnaul:20261217T112500
-UID:20261217T0955_2262997903900199830@altstu
+UID:20261217T0955_4931954779790962878@altstu
 DESCRIPTION:Преподаватель: Беседина В.Г.завед
  ующий кафедрой\nАудитория: 537-5 ГК
 LOCATION:537-5 ГК
@@ -793,7 +539,7 @@ BEGIN:VEVENT
 SUMMARY:Иностранный язык (пр.\, подгруппа Б)
 DTSTART;TZID=Asia/Barnaul:20261217T095500
 DTEND;TZID=Asia/Barnaul:20261217T112500
-UID:20261217T0955_7211572736282870429@altstu
+UID:20261217T0955_1153765820433084958@altstu
 DESCRIPTION:Преподаватель: Манухина И.А.доцен
  т\nАудитория: 251 ГК
 LOCATION:251 ГК
@@ -802,7 +548,7 @@ BEGIN:VEVENT
 SUMMARY:Иностранный язык (пр.\, подгруппа В)
 DTSTART;TZID=Asia/Barnaul:20261217T095500
 DTEND;TZID=Asia/Barnaul:20261217T112500
-UID:20261217T0955_6054144469837376014@altstu
+UID:20261217T0955_988376430137840804@altstu
 DESCRIPTION:Преподаватель: Исакова О.В.доцент
  \nАудитория: 537-4 ГК
 LOCATION:537-4 ГК
@@ -811,7 +557,7 @@ BEGIN:VEVENT
 SUMMARY:Инженерная графика (л.)
 DTSTART;TZID=Asia/Barnaul:20261217T113500
 DTEND;TZID=Asia/Barnaul:20261217T130500
-UID:20261217T1135_4624051550593668877@altstu
+UID:20261217T1135_4901635254640545825@altstu
 DESCRIPTION:Преподаватель: Шишковская И.Л.доц
  ент\nАудитория: 205 Г
 LOCATION:205 Г
@@ -820,7 +566,7 @@ BEGIN:VEVENT
 SUMMARY:История России (л.)
 DTSTART;TZID=Asia/Barnaul:20261217T133500
 DTEND;TZID=Asia/Barnaul:20261217T150500
-UID:20261217T1335_7000497890870183206@altstu
+UID:20261217T1335_4628051444488508343@altstu
 DESCRIPTION:Преподаватель: Голуенко Т.А.доцен
  т\nАудитория: 205 Г
 LOCATION:205 Г
@@ -829,25 +575,25 @@ BEGIN:VEVENT
 SUMMARY:Инженерная графика (л.р.)
 DTSTART;TZID=Asia/Barnaul:20261218T081500
 DTEND;TZID=Asia/Barnaul:20261218T094500
-UID:20261218T0815_6367554614317786003@altstu
-DESCRIPTION:Преподаватель: Гурьев А.М.заведую
- щий кафедрой\nАудитория: 202 ГК
+UID:20261218T0815_1489682907543618761@altstu
+DESCRIPTION:Преподаватель: Малькова Н.Ю.старш
+ ий преподаватель\nАудитория: 202 ГК
 LOCATION:202 ГК
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Инженерная графика (л.р.)
 DTSTART;TZID=Asia/Barnaul:20261218T081500
 DTEND;TZID=Asia/Barnaul:20261218T094500
-UID:20261218T0815_6367554614317786003@altstu
-DESCRIPTION:Преподаватель: Малькова Н.Ю.старш
- ий преподаватель\nАудитория: 202 ГК
+UID:20261218T0815_1489682907543618761@altstu
+DESCRIPTION:Преподаватель: Гурьев А.М.заведую
+ щий кафедрой\nАудитория: 202 ГК
 LOCATION:202 ГК
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Высшая математика (пр.)
 DTSTART;TZID=Asia/Barnaul:20261218T095500
 DTEND;TZID=Asia/Barnaul:20261218T112500
-UID:20261218T0955_5268300280818769481@altstu
+UID:20261218T0955_7319812505884287137@altstu
 DESCRIPTION:Преподаватель: Гринева Т.В.доцент
  \nАудитория: 506 В
 LOCATION:506 В
@@ -856,17 +602,73 @@ BEGIN:VEVENT
 SUMMARY:Высшая математика (л.)
 DTSTART;TZID=Asia/Barnaul:20261218T113500
 DTEND;TZID=Asia/Barnaul:20261218T130500
-UID:20261218T1135_332681585102694627@altstu
+UID:20261218T1135_3447130887912531081@altstu
 DESCRIPTION:Преподаватель: Гринева Т.В.доцент
  \nАудитория: 506 В
 LOCATION:506 В
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Информатика (л.р.\, подгруппа А)
+DTSTART;TZID=Asia/Barnaul:20261221T113500
+DTEND;TZID=Asia/Barnaul:20261221T130500
+UID:20261221T1135_3668248590286406340@altstu
+DESCRIPTION:Преподаватель: Зрюмова А.Г.заведу
+ ющий кафедрой\nАудитория: 264 ГК
+LOCATION:264 ГК
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Введение в компьютерное моделирова
+ ние (л.р.\, подгруппа Б)
+DTSTART;TZID=Asia/Barnaul:20261221T113500
+DTEND;TZID=Asia/Barnaul:20261221T130500
+UID:20261221T1135_5839570949404027552@altstu
+DESCRIPTION:Преподаватель: Соловьев В.А.старш
+ ий преподаватель\nАудитория: 426-а ГК
+LOCATION:426-а ГК
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Информатика (л.р.\, подгруппа А)
+DTSTART;TZID=Asia/Barnaul:20261221T133500
+DTEND;TZID=Asia/Barnaul:20261221T150500
+UID:20261221T1335_3668248590286406340@altstu
+DESCRIPTION:Преподаватель: Зрюмова А.Г.заведу
+ ющий кафедрой\nАудитория: 264 ГК
+LOCATION:264 ГК
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Введение в компьютерное моделирова
+ ние (л.р.\, подгруппа Б)
+DTSTART;TZID=Asia/Barnaul:20261221T133500
+DTEND;TZID=Asia/Barnaul:20261221T150500
+UID:20261221T1335_5839570949404027552@altstu
+DESCRIPTION:Преподаватель: Соловьев В.А.старш
+ ий преподаватель\nАудитория: 426-а ГК
+LOCATION:426-а ГК
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Химия (л.р.\, подгруппа А)
+DTSTART;TZID=Asia/Barnaul:20261222T095500
+DTEND;TZID=Asia/Barnaul:20261222T112500
+UID:20261222T0955_7252254080826070744@altstu
+DESCRIPTION:Преподаватель: Чернова Н.П.доцент
+ \nАудитория: 508 ГК
+LOCATION:508 ГК
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Компьютерная графика (л.)
+DTSTART;TZID=Asia/Barnaul:20261222T113500
+DTEND;TZID=Asia/Barnaul:20261222T130500
+UID:20261222T1135_6370981962040986339@altstu
+DESCRIPTION:Преподаватель: Чепуштанов А.А.доц
+ ент\nАудитория: 518 ГК
+LOCATION:518 ГК
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Основы российской государственност
  и (Дзач)
 DTSTART;TZID=Asia/Barnaul:20261223T081500
 DTEND;TZID=Asia/Barnaul:20261223T094500
-UID:20261223T0815_3009413985438467298@altstu
+UID:20261223T0815_6496576160874820817@altstu
 DESCRIPTION:Преподаватель: Цыганенко Н.В.доце
  нт\nАудитория: 205 ПК
 LOCATION:205 ПК
@@ -875,7 +677,7 @@ BEGIN:VEVENT
 SUMMARY:Инженерная графика (зач.)
 DTSTART;TZID=Asia/Barnaul:20261223T095500
 DTEND;TZID=Asia/Barnaul:20261223T112500
-UID:20261223T0955_189596446224734051@altstu
+UID:20261223T0955_1518577785731497883@altstu
 DESCRIPTION:Преподаватель: Малькова Н.Ю.старш
  ий преподаватель\nАудитория: 202 ГК
 LOCATION:202 ГК
@@ -884,7 +686,7 @@ BEGIN:VEVENT
 SUMMARY:Иностранный язык (зач.\, подгруппа А)
 DTSTART;TZID=Asia/Barnaul:20261224T095500
 DTEND;TZID=Asia/Barnaul:20261224T112500
-UID:20261224T0955_6653105494837305094@altstu
+UID:20261224T0955_1101802932319825775@altstu
 DESCRIPTION:Преподаватель: Беседина В.Г.завед
  ующий кафедрой\nАудитория: 537-5 ГК
 LOCATION:537-5 ГК
@@ -893,7 +695,7 @@ BEGIN:VEVENT
 SUMMARY:Иностранный язык (зач.\, подгруппа Б)
 DTSTART;TZID=Asia/Barnaul:20261224T095500
 DTEND;TZID=Asia/Barnaul:20261224T112500
-UID:20261224T0955_3895526776586877110@altstu
+UID:20261224T0955_1622753561174303118@altstu
 DESCRIPTION:Преподаватель: Манухина И.А.доцен
  т\nАудитория: 251 ГК
 LOCATION:251 ГК
@@ -902,7 +704,7 @@ BEGIN:VEVENT
 SUMMARY:Иностранный язык (зач.\, подгруппа В)
 DTSTART;TZID=Asia/Barnaul:20261224T095500
 DTEND;TZID=Asia/Barnaul:20261224T112500
-UID:20261224T0955_9099561368092902420@altstu
+UID:20261224T0955_8587878647611732939@altstu
 DESCRIPTION:Преподаватель: Исакова О.В.доцент
  \nАудитория: 537-4 ГК
 LOCATION:537-4 ГК
@@ -911,7 +713,7 @@ BEGIN:VEVENT
 SUMMARY:Информатика (зач.)
 DTSTART;TZID=Asia/Barnaul:20261225T095500
 DTEND;TZID=Asia/Barnaul:20261225T112500
-UID:20261225T0955_3805711085441438458@altstu
+UID:20261225T0955_6516412428641654642@altstu
 DESCRIPTION:Преподаватель: Зрюмова А.Г.заведу
  ющий кафедрой\nАудитория: 264 ГК
 LOCATION:264 ГК
@@ -920,7 +722,7 @@ BEGIN:VEVENT
 SUMMARY:История России (зач.)
 DTSTART;TZID=Asia/Barnaul:20261225T113500
 DTEND;TZID=Asia/Barnaul:20261225T130500
-UID:20261225T1135_5118835814861443300@altstu
+UID:20261225T1135_846678893143220004@altstu
 DESCRIPTION:Преподаватель: Голуенко Т.А.доцен
  т\nАудитория: 407 В
 LOCATION:407 В
@@ -929,8 +731,8 @@ BEGIN:VEVENT
 SUMMARY:Химия (зач.)
 DTSTART;TZID=Asia/Barnaul:20261228T081500
 DTEND;TZID=Asia/Barnaul:20261228T094500
-UID:20261228T0815_7731385557126698676@altstu
-DESCRIPTION:Преподаватель: Чернова Н.П.доцент
+UID:20261228T0815_8371621599594598519@altstu
+DESCRIPTION:Преподаватель: Вихарев А.А.доцент
  \nАудитория: 506 ГК
 LOCATION:506 ГК
 END:VEVENT
@@ -938,8 +740,8 @@ BEGIN:VEVENT
 SUMMARY:Химия (зач.)
 DTSTART;TZID=Asia/Barnaul:20261228T081500
 DTEND;TZID=Asia/Barnaul:20261228T094500
-UID:20261228T0815_7731385557126698676@altstu
-DESCRIPTION:Преподаватель: Вихарев А.А.доцент
+UID:20261228T0815_8371621599594598519@altstu
+DESCRIPTION:Преподаватель: Чернова Н.П.доцент
  \nАудитория: 506 ГК
 LOCATION:506 ГК
 END:VEVENT
@@ -947,7 +749,7 @@ BEGIN:VEVENT
 SUMMARY:Физическая культура и спорт (зач.)
 DTSTART;TZID=Asia/Barnaul:20261229T095500
 DTEND;TZID=Asia/Barnaul:20261229T112500
-UID:20261229T0955_7274584733723033956@altstu
+UID:20261229T0955_98381053437856206@altstu
 DESCRIPTION:Преподаватель: Мусатова Е.Г.старш
  ий преподаватель\nАудитория: кабинет Спо
  ртманеж
@@ -957,7 +759,7 @@ BEGIN:VEVENT
 SUMMARY:Физическая культура и спорт (зач.)
 DTSTART;TZID=Asia/Barnaul:20261229T095500
 DTEND;TZID=Asia/Barnaul:20261229T112500
-UID:20261229T0955_7274584733723033956@altstu
+UID:20261229T0955_98381053437856206@altstu
 DESCRIPTION:Преподаватель: Бердышева Е.В.стар
  ший преподаватель\nАудитория: кабинет Сп
  ортманеж
@@ -967,7 +769,7 @@ BEGIN:VEVENT
 SUMMARY:Высшая математика (т. ФЭПО)
 DTSTART;TZID=Asia/Barnaul:20270112T081500
 DTEND;TZID=Asia/Barnaul:20270112T094500
-UID:20270112T0815_14433251126413537@altstu
+UID:20270112T0815_2873028975486311908@altstu
 DESCRIPTION:Преподаватель: Гринева Т.В.доцент
  \nАудитория: 414 В
 LOCATION:414 В
@@ -976,7 +778,7 @@ BEGIN:VEVENT
 SUMMARY:Высшая математика (экз.)
 DTSTART;TZID=Asia/Barnaul:20270112T095500
 DTEND;TZID=Asia/Barnaul:20270112T112500
-UID:20270112T0955_5465445822802849665@altstu
+UID:20270112T0955_5074263085235613373@altstu
 DESCRIPTION:Преподаватель: Гринева Т.В.доцент
 END:VEVENT
 BEGIN:VEVENT
@@ -984,7 +786,7 @@ SUMMARY:Введение в компьютерное моделирова
  ние (экз.)
 DTSTART;TZID=Asia/Barnaul:20270118T081500
 DTEND;TZID=Asia/Barnaul:20270118T094500
-UID:20270118T0815_1376592201567647890@altstu
+UID:20270118T0815_7936796746444805715@altstu
 DESCRIPTION:Преподаватель: Пронин С.П.професс
  ор
 END:VEVENT
@@ -992,7 +794,7 @@ BEGIN:VEVENT
 SUMMARY:Компьютерная графика (экз.)
 DTSTART;TZID=Asia/Barnaul:20270122T081500
 DTEND;TZID=Asia/Barnaul:20270122T094500
-UID:20270122T0815_5796793928927866105@altstu
+UID:20270122T0815_1640207496494069289@altstu
 DESCRIPTION:Преподаватель: Чепуштанов А.А.доц
  ент
 END:VEVENT
